@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mother Gold Properties</title>
+<meta name="claude:search" content="A premium real estate website prototype for Dubai with an arch-framed video hero that opens to full screen as you scroll, a pinned horizontal gallery of communities, listings for sale and rent with filters, property pages with galleries, enquiries and rent payment checkout, a tenant portal and a property manager dashboard. Ivory, sand and night tones with champagne gold and a didone serif.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,500&family=Urbanist:wght@300..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><symbol id="mg" viewBox="0 0 141.7 141.7"><path fill="currentColor" d="M70.99 64.96 37.6 31.81v77.01h6.83V47.83l34.53 34.06-8.32 8.37-7.58-7.71 6.6-6.46-4.58-4.92-11.1 11.17 16.65 17.55 17.46-17.94L75.9 69.86 96.98 48.62v60.2h6.89v-76.5Z"/><path fill="currentColor" d="M138.54 67h-.84v-.02h-26.53v7.94h19.38a59.6 59.6 0 0 1-4.56 19.15 60.1 60.1 0 0 1-12.86 19.06 60.1 60.1 0 0 1-19.06 12.85 59.5 59.5 0 0 1-23.34 4.71 59.5 59.5 0 0 1-23.34-4.71 60.1 60.1 0 0 1-19.06-12.85 60.1 60.1 0 0 1-12.85-19.06 59.5 59.5 0 0 1-4.71-23.34 59.5 59.5 0 0 1 4.71-23.34 60.1 60.1 0 0 1 12.85-19.06A60.1 60.1 0 0 1 47.4 15.48a59.5 59.5 0 0 1 23.34-4.71 59.5 59.5 0 0 1 23.34 4.71 60.1 60.1 0 0 1 19.06 12.86 60.1 60.1 0 0 1 12.86 19.06 59.6 59.6 0 0 1 3.22 10.01h8.12C131.13 26.29 103.67 2.83 70.73 2.83 33.23 2.83 2.83 33.23 2.83 70.73s30.4 67.91 67.9 67.91 67.91-30.4 67.91-67.91c0-1.25-.04-2.5-.1-3.73Z"/></symbol></defs></svg>
+
+<header class="nav" id="nav">
+  <a class="brand" href="#home" aria-label="Mother Gold Properties home"><svg aria-hidden="true"><use href="#mg"/></svg><span><b>Mother Gold</b><small>PROPERTIES</small></span></a>
+  <nav class="nl" aria-label="Main"><a href="#buy" data-r="buy">Buy</a><a href="#rent" data-r="rent">Rent</a><a href="#communities" data-r="communities">Communities</a><a href="#about" data-r="about">About</a><a href="#contact" data-r="contact">Contact</a></nav>
+  <div class="nr"><a class="tx" href="#signin" data-r="signin">Sign in</a><a class="btn au na" href="#enquire" id="navEnq">Enquire</a><button class="mbtn" id="burger" aria-label="Open menu" aria-expanded="false"><i></i><span>Menu</span></button></div>
+</header>
+
+<div class="menu" id="menu" aria-hidden="true">
+  <button class="x" id="menuX">Close</button>
+  <div class="ml"><nav><a href="#home">Home</a><a href="#buy">Buy</a><a href="#rent">Rent</a><a href="#communities">Communities</a><a href="#about">About us</a><a href="#contact">Contact</a><a href="#signin">Sign in</a></nav>
+  <div><p class="mut" style="margin-bottom:10px">Communities</p><div class="cm" id="menuComms"></div><p style="margin-top:24px">+971 4 555 0142 · hello@mothergold.example</p></div></div>
+  <div class="mr"><img id="menuImg" src="media/l/burj-twilight.jpg" alt=""></div>
+</div>
+
+<main id="view"></main>
+
+<div class="cc" id="cc"><div class="pn" role="dialog" aria-label="Concierge"><p style="font:600 22px 'Cormorant Garamond';margin-bottom:6px">Concierge</p><a href="https://wa.me/971505550187">WhatsApp <span>→</span></a><a href="#contact">Call +971 4 555 0142 <span>→</span></a><a href="#enquire">Book a private viewing <span>→</span></a></div><button id="ccBtn" aria-label="Open concierge" aria-expanded="false"><svg><use href="#mg"/></svg></button></div>
+
+<footer>
+  <div class="wrap">
+    <div class="fcrest"><svg><use href="#mg"/></svg><b>Mother Gold Properties</b><span>Sales, leasing and property management across Dubai</span></div>
+    <div class="fg">
+      <div><h4>Properties</h4><a href="#buy">For sale</a><a href="#rent">For rent</a><a href="#properties">All listings</a><a href="#communities">Communities</a></div>
+      <div><h4>Company</h4><a href="#about">About us</a><a href="#contact">Contact us</a><a href="#faq">FAQ</a><a href="#enquire">Book a viewing</a></div>
+      <div><h4>Accounts</h4><a href="#signin">Tenant sign in</a><a href="#signin">Manager sign in</a><a href="#legal">Privacy policy</a><a href="#legal">Terms and rental payment terms</a></div>
+      <div><h4>Visit</h4><p>Office 1204, Business Bay, Dubai</p><p style="margin-top:8px">+971 4 555 0142<br>hello@mothergold.example</p></div>
+    </div>
+    <div class="fb"><span>© 2026 Mother Gold Properties</span><span>Prototype with sample listings and people. Photography and film from Unsplash and Pexels contributors.</span></div>
+  </div>
+</footer>
+
+<div class="mod" id="mod" role="dialog" aria-modal="true"><div class="in" id="modIn"></div></div>
+<div class="toast" id="toast" role="status"></div>
+
+<script src="js/main.js"></script>
+
+</body>
+</html>
